@@ -3,6 +3,18 @@
 **Independent portfolio project | Htet Khaing Lin**  
 Python · Jupyter Notebook · Scikit-learn · Anvil
 
+## How this project started
+
+Last semester, I took a Python course as part of my MSc in Economic Data Analysis at Prague University of Economics and Business (VŠE). My teammate and I worked on a group project focused on diabetes prediction.
+
+With my previous working experience in telecommunications, I was curious to see how the same machine learning methods could be applied to customer churn. So, I decided to explore further through an independent project outside class hours.
+
+I analysed 3,150 customer records and compared Logistic Regression and Random Forest. One of the most interesting findings was that Logistic Regression identified more churners, while Random Forest offered a better overall balance between precision and recall on the holdout dataset.
+
+I became interested in how these predictions could actually be used by businesses, so I decided to build an interactive web application using Anvil. The most challenging part was connecting my Python models to Anvil through the Uplink and making everything work together. It was also the part I enjoyed exploring the most.
+
+The result is an end-to-end project combining Python data analysis, machine learning and an interactive application for customer risk scoring, batch analysis and retention campaign planning.
+
 ## Live interactive application
 
 [![Open Anvil application](https://img.shields.io/badge/Open-Telecom%20Retention%20Intelligence-18324F?style=for-the-badge)](https://super-valuable-pollution.anvil.app)
@@ -58,12 +70,6 @@ Using the scored batch, a hypothetical budget of 1,000 currency units, contact c
 | Random Forest holdout accuracy | 95.53% |
 | Random Forest holdout F1 | 0.857 |
 | Random Forest holdout ROC-AUC | 0.982 |
-
-## Overview
-
-As part of my MSc in Economic Data Analysis at Prague University of Economics and Business (VŠE), I developed this independent portfolio project to apply machine learning methods learned during my Python course to a business challenge related to my telecommunications experience: identifying customers at risk of leaving and supporting retention planning.
-
-The project compares Logistic Regression and Random Forest and translates predictive modelling into a four-section interactive decision-support application built with Anvil.
 
 ## Dataset and objective
 
