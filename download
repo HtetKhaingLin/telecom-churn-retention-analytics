@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.anvil_uplink_deps/
+.env
+.env.*
+outputs/
+*.joblib
+data/*.csv
+Customer Churn.csv

@@ -1,0 +1,17 @@
+section,metric,value,unit
+individual,churn_score_displayed,66.3,percent score
+individual,risk_band,Medium,category
+individual,predicted_class,Churn,category
+batch,records,100,records
+batch,low_risk,80,records
+batch,medium_risk,9,records
+batch,high_risk,11,records
+batch,highest_score_displayed,98.6,percent score
+planner,budget,1000,currency units
+planner,contact_cost,10,currency units
+planner,net_retention_value,100,currency units
+planner,targeted_records,100,records
+planner,spend,1000,currency units
+planner,break_even_retentions,10,records
+planner,required_success_rate,10,percent
+planner,lowest_targeted_score_displayed,0,percent score
